@@ -1,0 +1,44 @@
+<center>
+<div>
+<center>
+<h1>Guess the number from 1 to 10</h1>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<input id="usernumber">
+<button onclick="check()">Check</button>
+<p id="result">Right/Wrong</p>
+<p id="totscore">Score:10</p>
+</center>
+</div>
+</center>
+
+<script>
+    var a=Math.random()
+    var b=Math.floor(a*10)+1
+    console.log(b)
+    
+    
+    var score=10
+    function check()
+    {
+        var c=document.getElementById("usernumber")
+        var enterednumber = c.value
+    if(b==enterednumber){
+        var d=document.getElementById("won")
+        console.log("Right")
+        result.textContent="Right"
+        alert("you won")
+
+    }
+    else{
+        var e=document.getElementById("lose")
+        console.log("Wrong")
+        result.textContent="Wrong"
+        score=score-1
+        totscore.textContent=score
+    }
+    }
+
+</script>
